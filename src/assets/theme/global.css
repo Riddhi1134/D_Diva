@@ -1,0 +1,231 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fb;
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7c7c7;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   TABLE FIXES
+========================= */
+
+.MuiTable-root {
+  table-layout: fixed !important;
+  width: 100% !important;
+}
+
+.MuiTableHead-root .MuiTableCell-root {
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  white-space: nowrap;
+  padding: 16px 20px !important;
+  vertical-align: middle !important;
+}
+
+.MuiTableBody-root .MuiTableCell-root {
+  padding: 16px 20px !important;
+  vertical-align: middle !important;
+  font-size: 14px !important;
+}
+
+.MuiTableRow-root {
+  height: 70px;
+}
+
+/* =========================
+   CARD DESIGN
+========================= */
+
+.MuiCard-root {
+  border-radius: 20px !important;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.MuiButton-root {
+  text-transform: none !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.MuiOutlinedInput-root {
+  border-radius: 12px !important;
+  background: #fff;
+}
+
+/* =========================
+   DIALOGS
+========================= */
+
+.MuiDialog-paper {
+  border-radius: 20px !important;
+  padding: 6px;
+}
+
+/* =========================
+   SIDEBAR FIX
+========================= */
+
+.main-layout-fix {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* =========================
+   PAGE CONTAINER
+========================= */
+
+.page-container {
+  padding: 24px;
+}
+
+@media screen and (max-width: 1200px) {
+  .page-container {
+    padding: 16px;
+  }
+}
+
+/* =========================
+   HOVER EFFECTS
+========================= */
+
+.hover-card {
+  transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   STATUS COLORS
+========================= */
+
+.status-success {
+  background: #e8f5e9 !important;
+  color: #2e7d32 !important;
+}
+
+.status-warning {
+  background: #fff8e1 !important;
+  color: #ed6c02 !important;
+}
+
+.status-error {
+  background: #ffebee !important;
+  color: #d32f2f !important;
+}
+
+/* =========================
+   DASHBOARD STATS
+========================= */
+
+.dashboard-stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================
+   RESPONSIVE TABLE
+========================= */
+
+@media screen and (max-width: 900px) {
+  .MuiTableCell-root {
+    padding: 12px !important;
+    font-size: 12px !important;
+  }
+
+  .MuiButton-root {
+    font-size: 12px !important;
+  }
+}
+/* =========================
+   LUXURY THEME ADDITIONS
+   (matches Product Management page)
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+body { background: #faf6f2 !important; }
+
+.MuiTableHead-root .MuiTableCell-root {
+  background: linear-gradient(135deg, #8b1e3f, #c43d67) !important;
+  color: #fff !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+}
+
+.MuiTableBody-root .MuiTableCell-root {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 14px !important;
+  color: #333 !important;
+}
+
+.MuiButton-containedPrimary {
+  background: linear-gradient(135deg, #8b1e3f, #c43d67) !important;
+}
+
